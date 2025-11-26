@@ -1,0 +1,7 @@
+# Ignore Python virtual environment
+venv/
+./venv/
+
+# Ignore presentation video files
+.presentation*.mp4
+.presentation*.mov
